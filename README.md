@@ -1,4 +1,4 @@
-# Tintage
+# Tintage Ruby SDK
 
 Tintage SDK for Ruby - Image and video rendering platform SDK.
 
