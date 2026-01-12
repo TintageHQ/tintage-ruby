@@ -1,6 +1,6 @@
-# Tintage Ruby SDK
+# Tintage Ruby Library
 
-Tintage SDK for Ruby - Image and video rendering platform SDK.
+Tintage library for Ruby - Image and video rendering platform SDK.
 
 **⚠️ Warning: This package is not ready for production use. It is currently under active development.**
 
