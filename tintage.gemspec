@@ -6,7 +6,7 @@ Gem::Specification.new do |spec|
 
   spec.summary       = "Image and video rendering platform SDK."
   spec.description   = "Tintage SDK for Ruby - Image and video rendering platform SDK."
-  spec.homepage      = "https://github.com/TintageHQ/tintage-ruby"
+  spec.homepage      = "https://tintage.com"
   spec.license       = "MIT"
   spec.required_ruby_version = ">= 2.6.0"
 
